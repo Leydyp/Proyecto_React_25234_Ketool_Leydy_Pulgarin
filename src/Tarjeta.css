@@ -1,0 +1,240 @@
+.tarjeta{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px auto;
+    max-width: 16px auto;
+    max-width: 300px;
+    background-color: aquamarine;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.producto {
+  flex: 1 1 30%;
+  height: 250px;
+  color: white;
+  font-size: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.03);
+}
+
+.producto img {
+  z-index: 1;
+}
+
+.producto p {
+  z-index: 2;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5em;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+  text-transform: lowercase;
+}
+
+/* section-productos */ 
+
+.section-productos {
+  padding: 80px;
+}
+
+.section-productos h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--dark-color);
+}
+
+.section-productos p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--light-gray);
+
+}
+
+.producto_carrito{
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding-left: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+
+}
+
+.producto_carrito:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.producto_carrito img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.producto-descripcion {
+  text-align: left;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.producto-descripcion span {
+  color: var(--light-gray);
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.producto-descripcion h5 {
+  color: var(--dark-color);
+  font-size: 1rem;
+  margin-bottom: 10px;
+  flex-grow: 1;
+}
+
+.producto-descripcion h4 {
+  color: var(--primary-color);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: auto;
+}
+.carrito-btn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background-color: var(--primary-color);
+  color: wheat;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.carrito-btn:hover {
+  background-color: #f06f6f;
+  color: white;
+  transform: scale(1.1);
+}
+
+.mas-info-btn {
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  font-weight: bold;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.mas-info-btn:hover {
+ background: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Botón del carrito */
+.ver-carrito-btn {
+  background-color: #ff8ba0;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ver-carrito-btn:hover {
+  background-color: #ff6f8e;
+}
+
+/* Panel del carrito */
+.carrito-panel {
+  position: fixed;
+  top: 0;
+  right: -400px; /* Oculto inicialmente */
+  width: 350px;
+  height: 100vh;
+  background-color: #fff;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  overflow-y: auto;
+  z-index: 9999;
+  transition: right 0.3s ease-in-out;
+}
+
+.carrito-panel.activo {
+  right: 0; /* Se desplaza hacia dentro */
+}
+
+.carrito-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cerrar-carrito-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.carrito-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.carrito-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.vaciar-btn {
+  background-color: #f55;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.vaciar-btn:hover {
+  background-color: #d44;
+}

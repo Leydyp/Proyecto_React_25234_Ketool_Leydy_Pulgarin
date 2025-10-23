@@ -1,0 +1,109 @@
+.seccion_principal {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 111, 97, 1) 0%,
+    rgba(255, 127, 80, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  color: #ff6f61;
+  animation: fadeIn 1.5s;
+}
+
+.seccion_principal h2 {
+  font-size: 20rem;
+  font-weight: bold;
+}
+
+.bienvenida {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+  font-size: 2em;
+}
+
+.bienvenida2 {
+  color: #333;
+  font-size: 1.5em;
+}
+
+.textoPrincipal {
+  font-size: 500px;
+  font-weight: 900px;
+  color: black;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.imagen-cupcake {
+  width: 500px;
+  position: relative;
+  z-index: 2;
+  margin-top: -300px;
+}
+
+/* reseñas */
+
+.seccion-reseñas {
+  background-color: aquamarine;
+  padding: 4rem 2rem;
+}
+
+.grid-reseñas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+  align-items: start;
+}
+
+.titulo-ofertas {
+  font-size: 500px;
+  font-weight: 900px;
+  color: black;
+  margin: 0;
+  position: relative;
+}
+
+.macaron {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.columna-texto {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.encabezado-texto {
+  margin-bottom: 1rem;
+}
+
+.encabezado-texto h1 {
+  font-size: 5rem;
+  color: white;
+  margin: 0;
+  font-weight: bold;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  margin-top: 0.5rem;
+}
+
+.contenido-texto p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: black;
+  margin-bottom: 1rem;
+}

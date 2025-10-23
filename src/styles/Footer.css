@@ -1,0 +1,31 @@
+.footer {
+ 
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.footer-nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.footer-nav li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 400;
+}
+
+.footer-derechos {
+  font-weight: bold;
+  margin-top: 1rem;
+}
